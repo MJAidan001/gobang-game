@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gobang Game - Five in a Row</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Gobang Game</h1>
+        <div class="game-info">
+            <div id="current-player">Current Player: Black</div>
+            <button id="restart-btn">New Game</button>
+        </div>
+        <canvas id="game-canvas"></canvas>
+        <div class="instructions">
+            <h2>How to Play</h2>
+            <ul>
+                <li>Click on the board to place your piece</li>
+                <li>Black goes first</li>
+                <li>Get five pieces in a row (horizontal, vertical, or diagonal) to win</li>
+            </ul>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
